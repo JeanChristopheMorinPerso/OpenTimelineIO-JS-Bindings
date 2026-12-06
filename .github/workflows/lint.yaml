@@ -23,7 +23,7 @@ jobs:
         with:
           persist-credentials: false
 
-      - uses: jidicula/clang-format-action@v4.18.0
+      - uses: jidicula/clang-format-action@v4.19.0
         name: clang-format
         with:
           clang-format-version: "15"

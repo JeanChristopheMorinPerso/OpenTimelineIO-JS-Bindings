@@ -5,7 +5,7 @@ version: 'v0.0.3'
 workflows:
     '.github/workflows/lint.yaml':
         - 'actions/checkout@v7.0.1'
-        - 'jidicula/clang-format-action@v4.18.0'
+        - 'jidicula/clang-format-action@v4.19.0'
         - 'pnpm/setup@v3.2.0'
         - 'zizmorcore/zizmor-action@v0.8.1'
     '.github/workflows/tests.yaml':
@@ -47,9 +47,9 @@ dependencies:
         commit: 'sha1-9b3254085494b55a0f7c4c2b3d2d52cc712ce370'
         owner_id: 9919
         repo_id: 259445878
-    'jidicula/clang-format-action@v4.18.0':
-        ref: 'v4.18.0'
-        commit: 'sha1-654a770daa28443dd111d133e4083e21c1075674'
+    'jidicula/clang-format-action@v4.19.0':
+        ref: 'v4.19.0'
+        commit: 'sha1-66d8cc15d747754041095258163a80414bbf54ba'
         owner_id: 12765385
         repo_id: 250397925
     'pnpm/setup@v3.2.0':
